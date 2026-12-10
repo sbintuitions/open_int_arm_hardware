@@ -1,0 +1,118 @@
+CHANGES
+
+This file records modifications to the hardware design sources in this
+repository, as required by section 3.3(b) of the CERN-OHL-S v2.
+
+Anyone modifying this design should add a brief entry giving the date,
+the affected files and the nature of the modification. Information may be
+added to this file but must never be removed.
+
+Derived from: OpenArm Hardware 1.1.0
+  Archive: openarm-hardware-1.1.0.tar.gz
+    SHA-256: 3000b952fe660248be36eb83b1648a855e5cf33ab7a5d47a888323d2340495f6
+  File: STEP (assembly)/OpenArm_v1.1_follower.STEP
+    SHA-256: 2fcf7b551fead7813c68465846784c36717401eee7fd7d9b95b40f604f47f1ba
+Upstream source location: https://github.com/enactic/openarm_hardware/releases/tag/1.1.0
+
+Derived from: OpenArm Description 1.0.4 (Apache-2.0)
+  Commit: 5db5232d4bbf7396222437a568c625176bac1139
+  Files: meshes/arm/v10/visual/link1.dae ... link7.dae
+         meshes/arm/v10/collision/link0_symp.stl ... link7_symp.stl
+Upstream source location: https://github.com/enactic/openarm_description/tree/1.0.4
+
+----------------------------------------------------------------------
+
+2026-12-16  Arm (STEP)
+            Files: step/open_int_arm_v1.stp (arm sub-assembly)
+            Upstream parts imported into Autodesk Inventor, assigned
+            materials and appearances, re-assembled and re-exported as STEP
+            (AP214). Sub-assembly names, part names and the assembly
+            hierarchy are based on the upstream assembly, with changes
+            including the following:
+              - The end effector sub-assemblies (EE_Sub_Assembly_1,
+                EE_Sub_Assembly_Left_1) were removed.
+              - The upstream pedestal (pedestal_assembly_2) was removed.
+              - The J1-J2 and J4-J5 covers (J1-J2_Cover_v1.1,
+                J4-J5_Cover_v1.0), placed at the top level of the upstream
+                assembly, were moved into the arm sub-assemblies.
+              - The frame nuts (hntp6-6_2, x4 each) were removed from
+                L1_Sub_Assembly_1 and L1_Sub_Assembly_Left_2, as the
+                arm is mounted to the custom pedestal by a different method.
+              - The intermediate assembly OpenArm01_follower was removed;
+                the arm sub-assemblies are placed directly under the
+                top-level assembly.
+              - In the left arm, the parts J5_A_1_2, J6_A_1_2, J6_B_1_2 and
+                J6_D_1_2 were replaced by J5_A_3, J6_A_3, J6_B_3 and J6_D_3,
+                as used in the right arm. The upstream left-arm parts are
+                rotated copies of these parts with identical geometry.
+              - The mounting position of J1_B_2 was changed in both arms,
+                with different positions for the left and right arms, as
+                shown in the assembly manual. Its geometry is unmodified.
+              - The origins (local coordinate frames) of some parts and
+                sub-assemblies were changed.
+              - Some sub-assemblies and parts were renamed. Their geometry
+                is unmodified.
+              - The following sub-assemblies were renamed with the prefix
+                reassembled_, as their composition differs from the
+                upstream assembly:
+                - OpenArm01_follower_left_1
+                - OpenArm01_follower_right_1
+                - L1_Sub_Assembly_1
+                - L1_Sub_Assembly_Left_2
+            Part geometry is unmodified, and part placement is unmodified
+            except as noted above; part volumes were verified against the
+            upstream STEP data. The file is not byte-identical to the
+            upstream distribution.
+
+2026-12-16  Arm (STL)
+            Files: stl/arm/
+            Upstream parts re-exported as STL via Autodesk Inventor. Part
+            geometry is unmodified and the file names follow the upstream
+            STL files; the files are not byte-identical to the upstream
+            distribution.
+
+2026-12-16  Gripper
+            Files: step/open_int_arm_v1.stp (gripper sub-assembly), stl/gripper/
+            New gripper design.
+            Incorporates the following unmodified upstream parts:
+              - swivel_rotor
+              - swivel_link
+              - J8_B_2
+              - J8_A_2
+              - DM-J4310
+              - mr126zz
+              - dbsy4-5-4
+              - kbbs3-6
+            Modified the following upstream parts:
+              - int_ee_rod_rail_connector (upstream: rail_CNC_attachment_1):
+                Modified to allow mounting of custom fingers.
+            All other parts are new designs by SB Intuitions Corp.
+
+2026-12-16  Pedestal
+            Files: step/open_int_arm_v1.stp (pedestal sub-assembly),
+                   stl/pedestal/
+            New pedestal design, not derived from upstream.
+
+2026-12-16  Arm mounting
+            Files: step/open_int_arm_v1.stp
+            Changed the mounting method between the arm and the base to
+            suit the custom pedestal. Arm parts themselves are unmodified.
+
+2026-12-16  URDF meshes (arm)
+            Files: urdf/meshes/arm/
+            link1-7 visual meshes (.dae) and link0-7 collision meshes
+            (*_symp.stl) are copied from openarm_description 1.0.4
+            (meshes/arm/v10/) and are byte-identical to the upstream files.
+            They remain licensed under the Apache License 2.0.
+            The link0 visual mesh (link0.obj, link0.mtl) was exported via
+            Autodesk Inventor from the arm base sub-assembly in
+            step/open_int_arm_v1.stp (reassembled_L1_Sub_Assembly_1), which
+            is modified from the upstream OpenArm Hardware design as noted
+            under "Arm (STEP)". Licensed under the CERN-OHL-S v2.
+
+2026-12-16  URDF meshes (gripper, pedestal)
+            Files: urdf/meshes/gripper/, urdf/meshes/body/
+            Visual (.obj, .mtl) and collision (.stl) meshes exported via
+            Autodesk Inventor from simplified models of the gripper and
+            pedestal designs in this repository. Licensed under the
+            CERN-OHL-S v2.

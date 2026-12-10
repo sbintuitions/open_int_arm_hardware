@@ -1,0 +1,100 @@
+# This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+#
+# You may redistribute and modify this source and make products using it under
+# the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+#
+# This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+# INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+# PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
+#
+# Source location: https://github.com/sbintuitions/open_int_arm_hardware
+
+version = 1
+
+[[annotations]]
+path = [
+  "stl/arm/**",
+]
+SPDX-FileCopyrightText = ["2025 Enactic, Inc."]
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "step/open_int_arm_v1.stp",
+  "images/open_int_arm_v1.png",
+  "bom/arm_bom.md",
+  "bom/int_gripper_bom.md",
+  "bom/thumbnails/arm/**",
+  "bom/thumbnails/gripper/**",
+  "manual/fig/arm/**",
+  "manual/fig/gripper/**",
+  "manual/fig/overall/**",
+]
+SPDX-FileCopyrightText = ["2025 Enactic, Inc.", "2026 SB Intuitions Corp."]
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "stl/gripper/**",
+  "stl/pedestal/**",
+  "bom/int_pedestal_bom.md",
+  "bom/thumbnails/pedestal/**",
+  "manual/fig/pedestal/**",
+]
+SPDX-FileCopyrightText = "2026 SB Intuitions Corp."
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "urdf/open_int_arm_v1.urdf",
+]
+SPDX-FileCopyrightText = ["2025 Enactic, Inc.", "2026 SB Intuitions Corp."]
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+  "urdf/meshes/arm/visual/link*.dae",
+  "urdf/meshes/arm/collision/link*_symp.stl",
+]
+SPDX-FileCopyrightText = "2025 Enactic, Inc."
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+  "urdf/meshes/arm/visual/link0.obj",
+  "urdf/meshes/arm/visual/link0.mtl",
+  "urdf/meshes/gripper/**",
+]
+SPDX-FileCopyrightText = ["2025 Enactic, Inc.", "2026 SB Intuitions Corp."]
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "urdf/meshes/body/**",
+]
+SPDX-FileCopyrightText = "2026 SB Intuitions Corp."
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = [
+  "urdf/meshes/camera/**",
+]
+SPDX-FileCopyrightText = "2026 SB Intuitions Corp."
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+  "manual/*.md",
+]
+SPDX-FileCopyrightText = "2026 SB Intuitions Corp."
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+  "README.md",
+  "CHANGES.txt",
+  ".gitattributes"
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SB Intuitions Corp."
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
